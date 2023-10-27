@@ -1,1 +1,5 @@
-Welcome to the prueba2 wiki!
+# Taller GitHub
+### Integrantes
+- Valen
+- Robinson
+- Dani
